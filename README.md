@@ -26,3 +26,15 @@ PhD in Theoretical Chemistry, TU Dresden.
 My scientific background includes numerical simulations, computational chemistry and parallel computing on Linux HPC clusters.
 
 I am particularly interested in scientific software, high-performance computing, graphics programming and modern C++ development.
+
+### Implementations and Extensions
+
+The Octree library serves as the foundation for several experimental
+applications and extensions:
+
+- **Barnes–Hut Simulation:** N-body simulation using hierarchical
+  spatial decomposition and OpenMP.
+- **GPU Computing:** Experimental GPU-based computation using
+  Vulkan and Apple Metal.
+- **Real-Time Visualization:** GPU-accelerated rendering and
+  interactive visualization.
