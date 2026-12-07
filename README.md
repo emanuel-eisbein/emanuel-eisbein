@@ -1,16 +1,28 @@
-## Hi there 👋
+# Dr. Emanuel Eisbein
+### C++ Software Developer | Scientific Computing | GPU Computing
 
-<!--
-**emanuel-eisbein/emanuel-eisbein** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a C++ software developer with a background in theoretical chemistry and scientific computing.
 
-Here are some ideas to get you started:
+My work focuses on modern C++, algorithms, data structures, numerical simulation and performance-oriented software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Focus
+- **Languages:** C++20, C, Fortran
+- **Software Development:** STL, Qt, CMake, Git
+- **Algorithms:** Generic programming, data structures, numerical algorithms
+- **Parallel Computing:** OpenMP, MPI
+- **GPU Programming:** Apple Metal, Vulkan
+- **Platforms:** Linux, macOS
+
+### Featured Project
+
+**[Octree – Generic C++20 Octree Library](https://github.com/emanuel-eisbein/Octree)**
+
+A generic C++20 implementation of a hierarchical octree data structure, with a Barnes–Hut N-body simulation as an application.
+
+### Background
+
+PhD in Theoretical Chemistry, TU Dresden.
+
+My scientific background includes numerical simulations, computational chemistry and parallel computing on Linux HPC clusters.
+
+I am particularly interested in scientific software, high-performance computing, graphics programming and modern C++ development.
